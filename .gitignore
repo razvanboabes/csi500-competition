@@ -1,0 +1,20 @@
+# Data files — too large for git
+data/*.parquet
+data/*.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Generated outputs from scripts
+*.png
+test_extended_*.txt
+test_extended_*.csv
+drawdown_*.txt
+baseline_ic.txt
+
+# OS files
+.DS_Store
+Thumbs.db
